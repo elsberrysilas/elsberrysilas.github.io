@@ -1,0 +1,50 @@
+body {
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #025a8d;
+    color: rgb(233, 233, 233);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+section {
+    background-color: rgb(233, 233, 233);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #025a8d;
+}
+
+.profile-pic {
+    margin-left: auto;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.header-text {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.resume-button {
+    display: inline-block;
+    background-color: #333;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.resume-button:hover {
+    background-color: #555;
+}
